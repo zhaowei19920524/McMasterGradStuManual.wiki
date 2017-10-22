@@ -15,4 +15,4 @@ Welcome to the McMasterGradStuManual wiki!
 网站编辑组：
 
 1. 17-ECE-牛晨骁
-2. 13-MFin-Daisy Ding
+2. 17-ECE-刘欢
